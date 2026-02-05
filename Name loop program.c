@@ -1,0 +1,15 @@
+/* Name loop program */
+
+#include"stdio.h"
+
+int main()
+
+{
+	int i;
+	for ( i=1;i<=100 ;i++)
+	{
+		printf("%d. School of Management and Sciences,Varanasi\n",i);
+		
+	}
+	return 0;
+}
